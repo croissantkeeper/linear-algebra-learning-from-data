@@ -33,3 +33,7 @@ Reading notes on Gilbert Strang, *Linear Algebra and Learning from Data* (Welles
 - MIT 18.065 lecture videos (MIT OpenCourseWare): https://ocw.mit.edu/courses/18-065-matrix-methods-in-data-analysis-signal-processing-and-machine-learning-spring-2018/
 
 These are personal reading notes written in my own words. They are not affiliated with the book's author or publisher, and the book's content remains the copyright of its author. Issues pointing out mistakes are welcome.
+
+## License
+
+The notes in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt them for any purpose, including commercially, as long as you give appropriate credit (the author and a link to this repository) and indicate if changes were made.
